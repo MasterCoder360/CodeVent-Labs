@@ -53,7 +53,6 @@
           <a href="https://courses.labs.cosmospark.org" class="btn btn-primary">Start for free &rarr;</a>
           <a href="#" class="btn btn-secondary">See how it works</a>
         </div>
-
       </section>
 
       <div class="app-window preview-box">
@@ -65,162 +64,19 @@
           <p>CodeVent Labs is an interactive learning platform designed to help you master coding, science, and engineering. Build real projects, explore hands-on experiments, and develop the skills to turn your ideas into reality. Whether you're a beginner or a builder, there's always something new to create.</p>
           <a href="#" class="btn btn-primary">Explore Now &rarr;</a>
         </div>
-        <div class="preview content">
+      </div>
+
+      <div class="app-window preview-box">
+        <div class="preview-content">
           <h2>Your progress follows you</h2>
           <p>All your progress, including streaks, xp, lessons, and roles are saved in your account.</p>
-          <svg viewBox="0 0 400 720" width="400" height="720" xmlns="http://w3.org">
-  <defs>
-    <!-- Deep forest green background gradient -->
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#091a0d" />
-      <stop offset="50%" stop-color="#0d2b14" />
-      <stop offset="100%" stop-color="#11381a" />
-    </linearGradient>
-
-    <style>
-      .font-main {
-        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
-      }
-
-      /* Staggered slide-up entrance */
-      @keyframes slideUp {
-        0% {
-          opacity: 0;
-          transform: translateY(22px);
-        }
-        100% {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-
-      /* Pop-in animation for icons */
-      @keyframes popIn {
-        0% {
-          opacity: 0;
-          transform: scale(0.3) rotate(-15deg);
-        }
-        75% {
-          opacity: 1;
-          transform: scale(1.25) rotate(8deg);
-        }
-        100% {
-          opacity: 1;
-          transform: scale(1) rotate(0deg);
-        }
-      }
-
-      /* Gentle continuous float for icons after popping in */
-      @keyframes pulseFloat {
-        0%, 100% { transform: translateY(0px) scale(1); }
-        50% { transform: translateY(-3px) scale(1.08); }
-      }
-
-      /* Animation classes with staggered delays */
-      .anim-1 { opacity: 0; animation: slideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards; }
-      .anim-2 { opacity: 0; animation: slideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards; }
-      .anim-3 { opacity: 0; animation: slideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards; }
-      .anim-4 { opacity: 0; animation: slideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.65s forwards; }
-      .anim-5 { opacity: 0; animation: slideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.85s forwards; }
-      .anim-6 { opacity: 0; animation: slideUp 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 1.1s forwards; }
-
-      .icon-star {
-        opacity: 0;
-        transform-origin: 112px 232px;
-        animation: popIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.55s forwards,
-                   pulseFloat 2.5s ease-in-out 1.2s infinite;
-      }
-
-      .icon-bolt {
-        opacity: 0;
-        transform-origin: 138px 344px;
-        animation: popIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.75s forwards,
-                   pulseFloat 2.5s ease-in-out 1.5s infinite;
-      }
-
-      .icon-gem {
-        opacity: 0;
-        transform-origin: 112px 456px;
-        animation: popIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.95s forwards,
-                   pulseFloat 2.5s ease-in-out 1.8s infinite;
-      }
-    </style>
-  </defs>
-
-  <!-- Background -->
-  <rect width="400" height="720" fill="url(#bg-grad)" />
-
-  <!-- Header -->
-  <g class="anim-1">
-    <text x="200" y="102" fill="#70d62c" font-size="12" font-weight="800" letter-spacing="3.2" text-anchor="middle" class="font-main">
-      YOUR PROGRESS
-    </text>
-  </g>
-
-  <g class="anim-2">
-    <text x="200" y="148" fill="#ffffff" font-size="40" font-weight="900" letter-spacing="-0.5" text-anchor="middle" class="font-main">
-      follows you
-    </text>
-  </g>
-
-  <!-- Stat 1: 340 XP EARNED -->
-  <g class="anim-3">
-    <text x="212" y="252" fill="#ffffff" font-size="46" font-weight="900" text-anchor="middle" class="font-main">
-      340
-    </text>
-    <text x="212" y="276" fill="#9fb5a4" font-size="11" font-weight="800" letter-spacing="1.8" text-anchor="middle" class="font-main">
-      XP EARNED
-    </text>
-  </g>
-  <!-- Green Star Icon -->
-  <path class="icon-star" fill="#76d628" d="M112 222 L114.6 228.5 L121.5 229 L116.2 233.6 L117.8 240.4 L112 236.7 L106.2 240.4 L107.8 233.6 L102.5 229 L109.4 228.5 Z" />
-
-  <!-- Stat 2: 12 DAY STREAK -->
-  <g class="anim-4">
-    <text x="212" y="364" fill="#ffffff" font-size="46" font-weight="900" text-anchor="middle" class="font-main">
-      12
-    </text>
-    <text x="212" y="388" fill="#9fb5a4" font-size="11" font-weight="800" letter-spacing="1.8" text-anchor="middle" class="font-main">
-      DAY STREAK
-    </text>
-  </g>
-  <!-- Yellow Lightning Bolt Icon -->
-  <path class="icon-bolt" fill="#f7c815" d="M140 334 L132 345 L137.5 345 L135.5 354 L144 342.5 L138.5 342.5 Z" />
-
-  <!-- Stat 3: 520 GEMS -->
-  <g class="anim-5">
-    <text x="212" y="476" fill="#ffffff" font-size="46" font-weight="900" text-anchor="middle" class="font-main">
-      520
-    </text>
-    <text x="212" y="500" fill="#9fb5a4" font-size="11" font-weight="800" letter-spacing="1.8" text-anchor="middle" class="font-main">
-      GEMS
-    </text>
-  </g>
-  <!-- Cyan Gem Icon -->
-  <g class="icon-gem">
-    <rect x="104" y="449" width="16" height="13" rx="2.5" fill="none" stroke="#1cb0f6" stroke-width="2" />
-    <rect x="108" y="452.5" width="8" height="6" rx="1" fill="none" stroke="#1cb0f6" stroke-width="1.3" />
-    <line x1="104" y1="449" x2="108" y2="452.5" stroke="#1cb0f6" stroke-width="1.3" />
-    <line x1="120" y1="449" x2="116" y2="452.5" stroke="#1cb0f6" stroke-width="1.3" />
-    <line x1="104" y1="462" x2="108" y2="458.5" stroke="#1cb0f6" stroke-width="1.3" />
-    <line x1="120" y1="462" x2="116" y2="458.5" stroke="#1cb0f6" stroke-width="1.3" />
-  </g>
-
-  <!-- Bottom Pill Badge: Saved to the cloud -->
-  <g class="anim-6">
-    <rect x="102" y="544" width="196" height="36" rx="18" fill="#ffffff" />
-    <!-- Green Circle -->
-    <circle cx="121" cy="562" r="12.5" fill="#58cc02" />
-    <!-- White Cloud inside Circle -->
-    <path fill="#ffffff" d="M116.5 566.5 H125.5 C127.2 566.5 128.5 565.2 128.5 563.5 C128.5 561.9 127.3 560.6 125.7 560.5 C125.3 558.4 123.5 556.8 121.3 556.8 C119.3 556.8 117.6 558.1 117 559.9 C115.3 560.2 114 561.6 114 563.3 C114 565.1 115.1 566.5 116.5 566.5 Z" />
-    <!-- Pill Text -->
-    <text x="213" y="567" fill="#18241b" font-size="14" font-weight="800" text-anchor="middle" class="font-main">
-      Saved to the cloud
-    </text>
-  </g>
-</svg>
-
-
+          <a href="#" class="btn btn-primary">View Dashboard &rarr;</a>
+        </div>
+        <div class="preview-image">
+           <div class="preview-image">
+  <object id="progress-svg" data="progress.svg" type="image/svg+xml" style="width: 100%; height: auto;"></object>
+</div>
+        </div>
       </div>
     </main>
 
