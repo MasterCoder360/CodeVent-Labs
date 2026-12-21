@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 960" width="100%" height="100%">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.06"/>
+    </filter>
+    <style>
+      .f { font-family: system-ui, -apple-system, sans-serif; }
+#cam {
+  transform-origin: 300px 190px;
+  animation: zm 4s cubic-bezier(.25, 1, .5, 1) forwards;
+}
+@keyframes zm {
+  0%, 8% { transform: translate(0, 0) scale(1); }
+  38%, 100% { transform: translate(95px, 140px) scale(1.38); }
+}
+
+/* Snappy 0.35s cascade starting at 1.4s */
+.p1 { transform-origin: 132px 195px; animation: pop .45s cubic-bezier(.34, 1.56, .64, 1) 1.40s forwards; }
+.p2 { transform-origin: 212px 195px; animation: pop .45s cubic-bezier(.34, 1.56, .64, 1) 1.75s forwards; }
+.p3 { transform-origin: 292px 195px; animation: pop .45s cubic-bezier(.34, 1.56, .64, 1) 2.10s forwards; }
+.p4 { transform-origin: 372px 195px; animation: pop .45s cubic-bezier(.34, 1.56, .64, 1) 2.45s forwards; }
+
+@keyframes pop {
+  0%, 100% { transform: scale(1); }
+  45% { transform: scale(1.14); }
+}
+
+.c1 { opacity: 0; animation: fi .3s ease-out 1.40s forwards; }
+.c2 { opacity: 0; animation: fi .3s ease-out 1.75s forwards; }
+.c3 { opacity: 0; animation: fi .3s ease-out 2.10s forwards; }
+.c4 { opacity: 0; animation: fi .3s ease-out 2.45s forwards; }
+      @keyframes fi { to { opacity: 1; } }
+      /* Pause all animations until scrolled into view */
+#cam, .p1, .p2, .p3, .p4, .c1, .c2, .c3, .c4 {
+  animation-play-state: paused;
+}
+
+/* Start animations when scrolled into view */
+svg.play #cam,
+svg.play .p1, svg.play .p2, svg.play .p3, svg.play .p4,
+svg.play .c1, svg.play .c2, svg.play .c3, svg.play .c4 {
+  animation-play-state: running;
+}
+    </style>
+  </defs>
+
+  <rect width="600" height="960" fill="#FFF"/>
+  <g id="cam" class="f">
+    <!-- Header -->
+    <text x="295" y="32" text-anchor="middle" font-size="18" font-weight="800"><tspan fill="#1E293B">CODE</tspan><tspan fill="#2563EB">VENT</tspan><tspan fill="#1E293B">LABS</tspan></text>
+    <text x="335" y="44" text-anchor="middle" font-size="7.5" font-weight="700" fill="#475569">BY COSMOSPARK</text>
+    <g transform="translate(515,20)" stroke="#1E293B" stroke-width="1.8" fill="none"><circle cx="10" cy="6" r="4.5"/><path d="M2 19c0-4.5 3.6-7 8-7s8 2.5 8 7" stroke-linecap="round"/></g>
+    <g transform="translate(555,20)"><path d="M2 3h3l2.4 11h10.2l2.4-8H6" stroke="#1E293B" stroke-width="1.8" fill="none"/><circle cx="8.5" cy="18" r="1.6" fill="#1E293B"/><circle cx="16.5" cy="18" r="1.6" fill="#1E293B"/><circle cx="18" cy="4" r="6.5" fill="#EF4444"/><text x="18" y="7" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFF">0</text></g>
+    <g font-size="13" font-weight="600" text-anchor="middle" fill="#475569">
+      <text x="148" y="68">Home</text><text x="204" y="68" fill="#58CC02" font-weight="700">Courses</text><text x="262" y="68">Install</text><text x="314" y="68">World</text><text x="378" y="68">View More</text><text x="452" y="68">Our Goal</text>
+    </g>
+    <line x1="0" y1="88" x2="600" y2="88" stroke="#E2E8F0"/>
+
+    <!-- Stats Bar -->
+    <g transform="translate(0,102)" font-size="14" font-weight="700" fill="#334155">
+      <path d="M22 8c-3 3.5-5 6.5-5 9.5a5 5 0 0 0 10 0c0-1.5-.8-3.2-2-4.8-.3 1.2-1.2 2-2 2-.8 0-1.3-.7-1.1-1.7.3-1.4 1.1-3.2.1-5z" fill="#F97316"/><text x="36" y="21">1</text>
+      <path d="M68 7l-6 9h5l-1 7 6-9h-5l1-7z" fill="#FACC15"/><text x="82" y="21">85</text>
+      <polygon points="122,8 129,13 122,23 115,13" fill="#38BDF8"/><text x="138" y="21">200</text>
+      <path d="M185 22.5l-1.2-1.1C179.4 17.4 176.5 14.8 176.5 11.6c0-2.6 2-4.6 4.6-4.6 1.5 0 2.9.7 3.9 1.8 1-1.1 2.4-1.8 3.9-1.8 2.6 0 4.6 2 4.6 4.6 0 3.2-2.9 5.8-7.3 9.8l-1.2 1.1z" fill="#EF4444"/><text x="200" y="21" font-size="16">∞</text>
+      <circle cx="238" cy="16" r="9" fill="none" stroke="#CBD5E1" stroke-width="2.2"/><text x="258" y="21">0/30</text>
+      <path d="M427 14h4l5-4v14l-5-4h-4v-6z" fill="#22C55E"/>
+      <rect x="460" y="2" width="126" height="28" rx="14" fill="#FFF" stroke="#E2E8F0"/>
+      <text x="523" y="20" text-anchor="middle" font-size="12.5" font-weight="600">Raahil Aalam</text>
+    </g>
+
+    <!-- Channels Strip -->
+    <rect x="0" y="144" width="600" height="102" fill="#F8FAFC"/>
+    <line x1="0" y1="144" x2="600" y2="144" stroke="#E2E8F0"/>
+    <line x1="0" y1="246" x2="600" y2="246" stroke="#E2E8F0"/>
+
+    <!-- 1. Python (Active) -->
+    <g transform="translate(14,154)">
+      <rect width="76" height="82" rx="12" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5" filter="url(#sh)"/>
+      <g transform="translate(22,12) scale(1.15)">
+        <path d="M13.8 2C9.5 2 9.8 3.9 9.8 3.9v2h4.1v.6H8.1S5.3 6.2 5.3 10.6c0 4.4 2.5 4.2 2.5 4.2h1.5v-2s-.1-2.5 2.4-2.5h4.1s2.3.1 2.3-2.2V4.4S18.4 2 13.8 2z" fill="#3776AB"/>
+        <path d="M14.2 25.5c4.3 0 4-1.9 4-1.9v-2h-4.1V21h5.8s2.8.3 2.8-4.1c0-4.4-2.5-4.2-2.5-4.2h-1.5v2s.1 2.5-2.4 2.5h-4.1s-2.3-.1-2.3 2.2v3.7s-.3 2.4 4.3 2.4z" fill="#FFD43B"/>
+      </g>
+      <text x="38" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16A34A">Python</text>
+    </g>
+
+    <!-- 2. Web Dev -->
+    <g class="p1">
+      <g transform="translate(94,154)">
+        <rect width="76" height="82" rx="12" fill="#FFF" stroke="#E2E8F0"/>
+        <g transform="translate(23,14)" stroke="#CBD5E1" stroke-width="2" fill="none"><circle cx="15" cy="15" r="13"/><ellipse cx="15" cy="15" rx="6" ry="13"/><line x1="2" y1="15" x2="28" y2="15"/></g>
+        <text x="38" y="68" text-anchor="middle" font-size="11.5" font-weight="600" fill="#94A3B8">Web Dev</text>
+      </g>
+      <g class="c1" transform="translate(94,154)">
+        <rect width="76" height="82" rx="12" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.8" filter="url(#sh)"/>
+        <g transform="translate(23,14)"><circle cx="15" cy="15" r="13" fill="#3B82F6"/><ellipse cx="15" cy="15" rx="6" ry="13" fill="none" stroke="#DBEAFE" stroke-width="1.8"/><line x1="2" y1="15" x2="28" y2="15" stroke="#DBEAFE" stroke-width="1.8"/></g>
+        <text x="38" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563EB">Web Dev</text>
+      </g>
+    </g>
+
+    <!-- 3. Robotics -->
+    <g class="p2">
+      <g transform="translate(174,154)">
+        <rect width="76" height="82" rx="12" fill="#FFF" stroke="#E2E8F0"/>
+        <g transform="translate(23,13)" stroke="#CBD5E1" stroke-width="2" fill="none"><line x1="15" y1="2" x2="15" y2="7"/><circle cx="15" cy="2" r="1.5" fill="#CBD5E1"/><rect x="5" y="7" width="20" height="16" rx="4"/><circle cx="11" cy="14" r="1.5" fill="#CBD5E1"/><circle cx="19" cy="14" r="1.5" fill="#CBD5E1"/><line x1="11" y1="19" x2="19" y2="19"/></g>
+        <text x="38" y="68" text-anchor="middle" font-size="11.5" font-weight="600" fill="#94A3B8">Robotics</text>
+      </g>
+      <g class="c2" transform="translate(174,154)">
+        <rect width="76" height="82" rx="12" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.8" filter="url(#sh)"/>
+        <g transform="translate(23,13)"><line x1="15" y1="2" x2="15" y2="7" stroke="#EA580C" stroke-width="2"/><circle cx="15" cy="2" r="2" fill="#EA580C"/><rect x="5" y="7" width="20" height="16" rx="4" fill="#F97316"/><circle cx="11" cy="14" r="1.8" fill="#FFF"/><circle cx="19" cy="14" r="1.8" fill="#FFF"/><line x1="11" y1="19" x2="19" y2="19" stroke="#FFF" stroke-width="2" stroke-linecap="round"/></g>
+        <text x="38" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#EA580C">Robotics</text>
+      </g>
+    </g>
+
+    <!-- 4. Scratch -->
+    <g class="p3">
+      <g transform="translate(254,154)">
+        <rect width="76" height="82" rx="12" fill="#FFF" stroke="#E2E8F0"/>
+        <g transform="translate(23,13)" stroke="#CBD5E1" stroke-width="2" fill="none"><path d="M6 12L8 4l5 4h4l5-4 2 8c2 2 2 7-1 10-3 2-13 2-16 0-3-3-3-8-1-10z"/></g>
+        <text x="38" y="68" text-anchor="middle" font-size="11.5" font-weight="600" fill="#94A3B8">Scratch</text>
+      </g>
+      <g class="c3" transform="translate(254,154)">
+        <rect width="76" height="82" rx="12" fill="#FEFCE8" stroke="#FACC15" stroke-width="1.8" filter="url(#sh)"/>
+        <g transform="translate(23,13)"><path d="M6 12L8 4l5 4h4l5-4 2 8c2 2 2 7-1 10-3 2-13 2-16 0-3-3-3-8-1-10z" fill="#F59E0B"/><circle cx="11.5" cy="14.5" r="1.6" fill="#FFF"/><circle cx="18.5" cy="14.5" r="1.6" fill="#FFF"/><polygon points="15,17 13.5,18.8 16.5,18.8" fill="#FFF"/></g>
+        <text x="38" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#D97706">Scratch</text>
+      </g>
+    </g>
+
+    <!-- 5. AI Basics -->
+    <g class="p4">
+      <g transform="translate(334,154)">
+        <rect width="76" height="82" rx="12" fill="#FFF" stroke="#E2E8F0"/>
+        <g transform="translate(23,13)" stroke="#CBD5E1" stroke-width="2" fill="none"><path d="M15 5c-3 0-5 2-5 4-2 0-4 2-4 4.5S8 18 10 18c0 2.5 2 4.5 5 4.5s5-2 5-4.5c2 0 4-2 4-4.5S22 9 20 9c0-2-2-4-5-4z"/><line x1="15" y1="5" x2="15" y2="22.5"/></g>
+        <text x="38" y="68" text-anchor="middle" font-size="11.5" font-weight="600" fill="#94A3B8">AI Basics</text>
+      </g>
+      <g class="c4" transform="translate(334,154)">
+        <rect width="76" height="82" rx="12" fill="#FAF5FF" stroke="#C084FC" stroke-width="1.8" filter="url(#sh)"/>
+        <g transform="translate(23,13)"><path d="M15 5c-3 0-5 2-5 4-2 0-4 2-4 4.5S8 18 10 18c0 2.5 2 4.5 5 4.5s5-2 5-4.5c2 0 4-2 4-4.5S22 9 20 9c0-2-2-4-5-4z" fill="#A855F7"/><line x1="15" y1="6" x2="15" y2="21.5" stroke="#F3E8FF" stroke-width="1.6"/></g>
+        <text x="38" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9333EA">AI Basics</text>
+      </g>
+    </g>
+
+    <!-- Course Progress & Unit Banner -->
+    <text x="14" y="286" font-size="20" font-weight="800" fill="#0F172A">Python Foundations</text>
+    <text x="14" y="308" font-size="13" font-weight="600" fill="#64748B">Section 1 · Unit 1 — Variables &amp; Types</text>
+    <rect x="14" y="328" width="530" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="14" y="328" width="90" height="12" rx="6" fill="#58CC02"/>
+    <text x="586" y="339" text-anchor="end" font-size="13" font-weight="700" fill="#58CC02">17%</text>
+
+    <g transform="translate(54,398)">
+      <rect width="492" height="96" rx="16" fill="#58CC02"/>
+              <rect x="20" y="16" width="90" height="22" rx="11" fill="#46A302"/>
+      <text x="65" y="31" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">JUMP HERE</text>
+      <text x="20" y="60" font-size="18" font-weight="800" fill="#FFF">UNIT 1</text>
+      <text x="20" y="80" font-size="14" font-weight="600" fill="#E2F8D3">Variables &amp; Types</text>
+      <rect x="424" y="24" width="48" height="48" rx="12" fill="#FFF"/>
+    </g>
+
+    <!-- Lesson Path Nodes -->
+    <g stroke="#CBD5E1" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round">
+      <line x1="300" y1="570" x2="260" y2="680"/>
+      <line x1="260" y1="680" x2="250" y2="790"/>
+      <line x1="250" y1="790" x2="270" y2="900"/>
+    </g>
+    <g transform="translate(300,570)">
+      <circle cy="5" r="30" fill="#D97706"/>
+      <circle r="30" fill="#FACC15"/>
+      <circle cx="22" cy="20" r="12" fill="#38BDF8" stroke="#FFF" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(260,680)">
+      <circle cy="5" r="30" fill="#D97706"/>
+      <circle r="30" fill="#FACC15"/>
+      <circle cx="22" cy="20" r="12" fill="#38BDF8" stroke="#FFF" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(250,790)">
+      <circle cy="5" r="30" fill="#D97706"/>
+      <circle r="30" fill="#FACC15"/>
+      <circle cx="22" cy="20" r="12" fill="#38BDF8" stroke="#FFF" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(270,900)">
+      <circle cy="5" r="30" fill="#D97706"/>
+      <circle r="30" fill="#FACC15"/>
+      <circle cx="22" cy="20" r="12" fill="#38BDF8" stroke="#FFF" stroke-width="2.5"/>
+    </g>
+  </g>
+  <script type="text/javascript"><![CDATA[
+    (function() {
+      const svg = document.documentElement;
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            svg.classList.add('play');
+            obs.disconnect();
+          }
+        });
+      }, { threshold: 0.15 });
+      observer.observe(svg);
+    })();
+  ]]></script>
+</svg>
+
